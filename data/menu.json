@@ -1,0 +1,63 @@
+{
+  "currency": "THB",
+  "note": "SAMPLE MENU - replace with the real items and prices. 'image' is optional: put files in assets/menu/ and name them here.",
+  "categories": [
+    {
+      "id": "signature",
+      "name": "Signature Cocktails",
+      "th": "ค็อกเทลซิกเนเจอร์",
+      "items": [
+        { "name": "Sundown Spritz", "th": "ซันดาวน์ สปริตซ์", "desc": "Aperol, prosecco, blood orange, soda", "price": 320, "tags": ["signature"], "image": "sundown-spritz.webp" },
+        { "name": "Smoked Old Fashioned", "th": "สโมกด์ โอลด์ แฟชั่น", "desc": "Bourbon, demerara, aromatic bitters, oak smoke", "price": 380, "tags": ["signature"], "image": "smoked-old-fashioned.webp" },
+        { "name": "Lemongrass Gimlet", "th": "ตะไคร้ กิมเล็ต", "desc": "Gin, lemongrass, kaffir lime, lime juice", "price": 340, "tags": [], "image": "lemongrass-gimlet.webp" },
+        { "name": "Mango Sticky Negroni", "th": "มะม่วงข้าวเหนียว เนโกรนี", "desc": "Gin, Campari, vermouth, mango, coconut", "price": 360, "tags": ["signature"], "image": "mango-negroni.webp" }
+      ]
+    },
+    {
+      "id": "classics",
+      "name": "Classics & Highballs",
+      "th": "ค็อกเทลคลาสสิก",
+      "items": [
+        { "name": "Margarita", "th": "มาร์การิตา", "desc": "Tequila, triple sec, fresh lime, salt rim", "price": 300, "tags": [] },
+        { "name": "Mojito", "th": "โมจิโต", "desc": "White rum, mint, lime, soda", "price": 300, "tags": [] },
+        { "name": "Gin & Tonic", "th": "จิน แอนด์ โทนิค", "desc": "London dry gin, tonic, citrus", "price": 280, "tags": [] },
+        { "name": "Whisky Highball", "th": "วิสกี้ ไฮบอล", "desc": "Japanese whisky, soda, lemon peel", "price": 300, "tags": [] }
+      ]
+    },
+    {
+      "id": "beer-wine",
+      "name": "Beer & Wine",
+      "th": "เบียร์และไวน์",
+      "items": [
+        { "name": "Draft Beer", "th": "เบียร์สด", "desc": "Ask our team for today's tap", "price": 160, "tags": [] },
+        { "name": "Craft Beer Bottle", "th": "คราฟต์เบียร์ขวด", "desc": "IPA, pale ale or lager", "price": 220, "tags": [] },
+        { "name": "House Red / White (Glass)", "th": "ไวน์แดง / ขาว (แก้ว)", "desc": "Selected by the bar", "price": 260, "tags": [] },
+        { "name": "Prosecco (Glass)", "th": "โปรเซกโก (แก้ว)", "desc": "Dry, crisp, lightly floral", "price": 290, "tags": [] }
+      ]
+    },
+    {
+      "id": "bites",
+      "name": "Bar Bites",
+      "th": "อาหารทานเล่น",
+      "items": [
+        { "name": "Truffle Fries", "th": "เฟรนช์ฟรายส์ทรัฟเฟิล", "desc": "Parmesan, truffle oil, garlic aioli", "price": 220, "tags": ["vegetarian"], "image": "truffle-fries.webp" },
+        { "name": "Crispy Pork Belly Bites", "th": "หมูสามชั้นทอดกรอบ", "desc": "Nam jim jaew dip, pickled chili", "price": 260, "tags": ["spicy"], "image": "pork-belly.webp" },
+        { "name": "Wagyu Sliders", "th": "สไลเดอร์วากิว", "desc": "Three mini burgers, cheddar, onion jam", "price": 390, "tags": ["signature"], "image": "wagyu-sliders.webp" },
+        { "name": "Spicy Salmon Tartare", "th": "ทาร์ทาร์แซลมอนรสเผ็ด", "desc": "Avocado, sesame, crispy wonton", "price": 320, "tags": ["spicy"], "image": "salmon-tartare.webp" },
+        { "name": "Grilled Chicken Satay", "th": "ไก่สะเต๊ะย่าง", "desc": "Peanut sauce, cucumber relish", "price": 240, "tags": [], "image": "satay.webp" },
+        { "name": "Burrata & Tomato", "th": "บูร์ราตาและมะเขือเทศ", "desc": "Basil oil, balsamic, toasted sourdough", "price": 340, "tags": ["vegetarian"], "image": "burrata.webp" }
+      ]
+    },
+    {
+      "id": "zero",
+      "name": "Non-Alcohol",
+      "th": "เครื่องดื่มไม่มีแอลกอฮอล์",
+      "items": [
+        { "name": "Virgin Sundown", "th": "เวอร์จิน ซันดาวน์", "desc": "Blood orange, passion fruit, soda", "price": 160, "tags": [] },
+        { "name": "Thai Iced Tea", "th": "ชาไทยเย็น", "desc": "Classic, creamy, sweet", "price": 120, "tags": [] },
+        { "name": "Soft Drinks", "th": "น้ำอัดลม", "desc": "Cola, soda, tonic", "price": 70, "tags": [] },
+        { "name": "Drinking Water", "th": "น้ำดื่ม", "desc": "", "price": 30, "tags": [] }
+      ]
+    }
+  ]
+}
