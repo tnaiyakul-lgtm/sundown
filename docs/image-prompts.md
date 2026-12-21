@@ -1,28 +1,36 @@
 # Sundown — Image Prompt Sheet (Gemini / ChatGPT)
 
-Use the **same style prefix on every image** so the whole menu looks like one photo shoot.
-Generate each image **square (1:1)**, save as the filename shown, put files in `assets/menu/`, then tell Claude. (Claude converts to WebP/resizes if needed.)
+Workflow: generate **square (1:1)** images with the prefix below, download, run
+`python tools/import_image.py <downloaded file> <name>` (makes a 900×900 WebP in `assets/menu/`), then in
+`data/menu.json` rename the item's `image_pending` field to `image`.
 
-## Style prefix (paste before every dish prompt)
+Free-tier note: Gemini and ChatGPT both cap daily image generations (~20–25 each). When one is full, use the other.
 
-> Professional editorial food and cocktail photography for a premium dark-themed bar in Bangkok. Moody low-key lighting, near-black slate or dark wood surface, soft warm rim light from the side, subtle warm bokeh in the background, shallow depth of field, rich contrast, 45-degree angle, centered composition with space around the subject, photorealistic, sharp focus, no text, no logos, no hands, no people, no watermark. Subject:
+## Prefix (drinks / products)
+> Ultra-realistic commercial product photograph, dark moody premium bar in Bangkok, soft warm rim light, shallow depth of field, cold condensation droplets, looks like a real photo, no people, no watermark. Subject:
 
-## Items
-
-| File | Subject (append after the prefix) |
+## Still pending (no photo yet)
+| File (`image_pending`) | Subject |
 |---|---|
-| `sundown-spritz.webp` | A large wine glass of orange spritz cocktail with ice, a blood-orange wheel garnish, bubbles visible, condensation on the glass |
-| `smoked-old-fashioned.webp` | A rocks glass with a large clear ice cube, amber bourbon old fashioned, orange peel twist, wisps of smoke rising |
-| `lemongrass-gimlet.webp` | A chilled coupe glass of pale green gimlet, a lemongrass stalk and a kaffir lime leaf garnish |
-| `mango-negroni.webp` | A rocks glass of deep orange-red negroni with a large ice cube, a thin mango slice and a dusting of toasted coconut |
-| `truffle-fries.webp` | Crispy golden fries piled in a black bowl, shaved parmesan, a small ramekin of garlic aioli |
-| `pork-belly.webp` | Golden crispy pork belly cubes on a dark plate, a small dish of spicy dipping sauce, sliced red chili |
-| `wagyu-sliders.webp` | Three mini wagyu burgers on a dark wooden board, melted cheddar, glossy brioche buns, caramelized onion jam |
-| `salmon-tartare.webp` | Diced fresh salmon tartare molded on a plate with avocado, black sesame, crispy wonton chips |
-| `satay.webp` | Grilled chicken satay skewers on a dark plate, peanut sauce in a small bowl, cucumber relish |
-| `burrata.webp` | A whole burrata on sliced heirloom tomatoes, basil oil drizzle, balsamic pearls, toasted sourdough on the side |
+| `spirit-sangsom.webp` | one bottle of Sang Som Thai spirit with its real label next to a tumbler of amber spirit with ice and a lime wedge |
+| `spirit-jw-black.webp` | one bottle of Johnnie Walker Black Label with its real label next to a tumbler of whisky with a large ice cube |
+| `spirit-jack.webp` | one bottle of Jack Daniel's Old No. 7 with its real label next to a rocks glass of whiskey on ice |
+| `spirit-absolut.webp` | one bottle of Absolut vodka with its real label next to a chilled glass of vodka soda with a lime wheel |
+| `spirit-bombay.webp` | one bottle of Bombay Sapphire gin (blue bottle) next to a gin and tonic with a lime wheel |
+| `spirit-hennessy.webp` | one bottle of Hennessy VS cognac with its real label next to a snifter of cognac |
+| `classic-margarita.webp` | a classic margarita in a coupe or rocks glass with a salt rim and a lime wheel |
+| `classic-mojito.webp` | a mojito in a tall glass with crushed ice, fresh mint sprig and lime wedges |
+| `classic-gin-tonic.webp` | a gin and tonic in a large balloon glass with ice, a lime wheel and juniper berries |
+| `classic-highball.webp` | a Japanese whisky highball in a tall glass with clear ice, soda bubbles and a lemon peel |
+| `zero-virgin.webp` | a bright orange-pink non-alcoholic fruit mocktail in a tall glass with ice, passion fruit and blood orange slice |
+| `zero-thai-tea.webp` | a tall glass of creamy Thai iced tea with ice, orange-brown colour with milk swirl |
 
-## Tips
-- If a result looks off (extra fingers of garnish, text on glass), regenerate rather than editing.
-- Keep the **same tool** for drinks and food if possible; ask the tool to "match the style of the previous image" for follow-ups in the same chat.
-- Replace the sample dishes/prices in `data/menu.json` first, then regenerate prompts for the final list (ask Claude).
+## Already done
+Promotions (6): `promo-singha`, `promo-chang`, `promo-heineken`, `promo-regency`, `promo-whisky`, `promo-happyhour`
+Beer (6): `beer-singha`, `beer-chang`, `beer-heineken`, `beer-leo`, `beer-tiger`, `beer-asahi`
+Spirits (1): `spirit-regency`
+Cocktails (4) and bites (6): `sundown-spritz`, `smoked-old-fashioned`, `lemongrass-gimlet`, `mango-negroni`, `truffle-fries`, `pork-belly`, `wagyu-sliders`, `salmon-tartare`, `satay`, `burrata`
+
+## Brand-label caution
+AI-generated bottles look photographic and usually show the right brand, but label details can be slightly off.
+Before launch, replace brand photos with the bar's own product photos if exact labels matter.
