@@ -88,6 +88,14 @@
   }, { rootMargin: '-30% 0px -65% 0px' });
   menuEl.querySelectorAll('.section').forEach(s => io.observe(s));
 
+  // ---------- reveal on scroll ----------
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const rv = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); rv.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    menuEl.querySelectorAll('.item, .promo-card, .section h2').forEach(el => { el.classList.add('reveal'); rv.observe(el); });
+  }
+
   // ---------- lightbox ----------
   const lb = document.createElement('div');
   lb.className = 'lb';

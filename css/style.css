@@ -78,3 +78,48 @@ button{font:inherit;color:inherit}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @media(min-width:600px){.item-img{flex-basis:124px;width:124px;height:124px}.promo-photo{aspect-ratio:16/10}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== v2 polish ===== */
+.hero{padding:46px 20px 26px;background:radial-gradient(110% 70% at 50% 0%,#241a0e 0%,#120e08 45%,var(--bg) 78%)}
+.logo{width:min(54vw,230px)}
+.tagline{font-size:1.05rem;letter-spacing:.28em;margin-top:6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px auto 0;max-width:280px;color:var(--gold)}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#7a5f38)}
+.orn::after{transform:scaleX(-1)}
+.orn i{font-style:normal;font-size:.5rem;opacity:.9}
+.tagline-th{margin-top:12px}
+
+.section{padding-top:44px}
+.section h2{font-size:2.15rem;font-weight:500;letter-spacing:.01em}
+.section .th{border-bottom:0;padding-bottom:0;margin:6px 0 10px}
+.section .th::after{content:"";display:block;height:1px;margin-top:16px;background:linear-gradient(90deg,#7a5f38,transparent 80%)}
+
+.item{padding:22px 0;gap:16px}
+.item-img{border-radius:12px;box-shadow:0 0 0 1px #2c2c2c,0 8px 20px rgba(0,0,0,.4)}
+.item:not(:has(.photo)){padding-left:16px;border-left:2px solid #3b2f1c}
+.item-name{font-weight:500;letter-spacing:.005em}
+.item-desc{color:#bdb7ab;line-height:1.5}
+
+.photo::after{content:"";position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;
+  background:rgba(10,10,10,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e2c48f' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7'/%3E%3C/svg%3E") center/13px no-repeat;
+  backdrop-filter:blur(4px);pointer-events:none}
+
+.promos .promo-card{border-color:#3a2d18;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.promo-photo{position:relative}
+.promo-photo::before{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(15,13,9,.85));z-index:1;pointer-events:none}
+.promo-body{position:relative;z-index:2;margin-top:-6px}
+.promo-card .item-price.big{font-size:2.1rem;font-weight:500}
+.promo-card .item-price.big::before{content:"฿";font-size:1rem;margin-right:2px;opacity:.8;vertical-align:.7em}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+.foot{background:linear-gradient(180deg,transparent,#120e08)}
+
+@media(min-width:760px){
+  .menu{max-width:900px}
+  .promos{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .promos h2,.promos .th{grid-column:1/-1}
+  .promos .promo-card{margin-bottom:0}
+  .promo-photo{aspect-ratio:4/3}
+}
