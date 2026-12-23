@@ -214,7 +214,7 @@
             }
           ],
           "tags": [],
-          "image_pending": "spirit-sangsom.webp"
+          "image": "spirit-sangsom.webp"
         },
         {
           "name": "Johnnie Walker Black Label",
@@ -233,7 +233,7 @@
           "tags": [
             "signature"
           ],
-          "image_pending": "spirit-jw-black.webp"
+          "image": "spirit-jw-black.webp"
         },
         {
           "name": "Jack Daniel's",
@@ -250,7 +250,7 @@
             }
           ],
           "tags": [],
-          "image_pending": "spirit-jack.webp"
+          "image": "spirit-jack.webp"
         },
         {
           "name": "Absolut Vodka",
@@ -267,7 +267,7 @@
             }
           ],
           "tags": [],
-          "image_pending": "spirit-absolut.webp"
+          "image": "spirit-absolut.webp"
         },
         {
           "name": "Bombay Sapphire",
@@ -284,7 +284,7 @@
             }
           ],
           "tags": [],
-          "image_pending": "spirit-bombay.webp"
+          "image": "spirit-bombay.webp"
         },
         {
           "name": "Hennessy VS",
@@ -303,7 +303,7 @@
           "tags": [
             "signature"
           ],
-          "image_pending": "spirit-hennessy.webp"
+          "image": "spirit-hennessy.webp"
         }
       ]
     },
@@ -365,7 +365,7 @@
           "desc": "Tequila, triple sec, fresh lime, salt rim",
           "price": 300,
           "tags": [],
-          "image_pending": "classic-margarita.webp"
+          "image": "classic-margarita.webp"
         },
         {
           "name": "Mojito",
@@ -373,7 +373,7 @@
           "desc": "White rum, mint, lime, soda",
           "price": 300,
           "tags": [],
-          "image_pending": "classic-mojito.webp"
+          "image": "classic-mojito.webp"
         },
         {
           "name": "Gin & Tonic",
@@ -381,7 +381,7 @@
           "desc": "London dry gin, tonic, citrus",
           "price": 280,
           "tags": [],
-          "image_pending": "classic-gin-tonic.webp"
+          "image": "classic-gin-tonic.webp"
         },
         {
           "name": "Whisky Highball",
@@ -389,7 +389,7 @@
           "desc": "Japanese whisky, soda, lemon peel",
           "price": 300,
           "tags": [],
-          "image_pending": "classic-highball.webp"
+          "image": "classic-highball.webp"
         }
       ]
     },
@@ -471,7 +471,7 @@
           "desc": "Blood orange, passion fruit, soda",
           "price": 160,
           "tags": [],
-          "image_pending": "zero-virgin.webp"
+          "image": "zero-virgin.webp"
         },
         {
           "name": "Thai Iced Tea",
@@ -479,7 +479,7 @@
           "desc": "Classic, creamy, sweet",
           "price": 120,
           "tags": [],
-          "image_pending": "zero-thai-tea.webp"
+          "image": "zero-thai-tea.webp"
         },
         {
           "name": "Soft Drinks",

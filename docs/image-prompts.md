@@ -9,8 +9,8 @@ Free-tier note: Gemini and ChatGPT both cap daily image generations (~20–25 ea
 ## Prefix (drinks / products)
 > Ultra-realistic commercial product photograph, dark moody premium bar in Bangkok, soft warm rim light, shallow depth of field, cold condensation droplets, looks like a real photo, no people, no watermark. Subject:
 
-## Still pending (no photo yet)
-| File (`image_pending`) | Subject |
+## Prompts used 2026-12-23 (all 12 done; reuse to regenerate)
+| File | Subject |
 |---|---|
 | `spirit-sangsom.webp` | one bottle of Sang Som Thai spirit with its real label next to a tumbler of amber spirit with ice and a lime wedge |
 | `spirit-jw-black.webp` | one bottle of Johnnie Walker Black Label with its real label next to a tumbler of whisky with a large ice cube |
@@ -28,7 +28,7 @@ Free-tier note: Gemini and ChatGPT both cap daily image generations (~20–25 ea
 ## Already done
 Promotions (6): `promo-singha`, `promo-chang`, `promo-heineken`, `promo-regency`, `promo-whisky`, `promo-happyhour`
 Beer (6): `beer-singha`, `beer-chang`, `beer-heineken`, `beer-leo`, `beer-tiger`, `beer-asahi`
-Spirits (1): `spirit-regency`
+Spirits (7), classics (4), zero-proof (2): `spirit-regency` plus the 12 in the table above
 Cocktails (4) and bites (6): `sundown-spritz`, `smoked-old-fashioned`, `lemongrass-gimlet`, `mango-negroni`, `truffle-fries`, `pork-belly`, `wagyu-sliders`, `salmon-tartare`, `satay`, `burrata`
 
 ## Brand-label caution
